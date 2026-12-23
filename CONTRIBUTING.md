@@ -7,9 +7,20 @@ https://github.com/majensen/libneo4j-omni). Please include test cases where
 possible, and use a style and approach consistent with what @cleishm
 has used in the rest of the library.
 
+> [!TIP]
+> The coding style and indentation is currently inconsistent.
+> Try to match the style of code that is adjacent to each of your changes.
+
+Aim for separate commits for unrelated changes.
+Avoid making incidental changes.
+You should be able to reason with maintainers about each change you make.
+Do ask for help if you’re uncertain. 🙂
+
 It may be worthwhile raising an issue on github for the contribution you
 intend to make before developing the code, to allow for discussion and feedback
 on the requirements.
+Opening an issue before a PR is not required for trivial and obvious fixes,
+but is highly encouraged for large or complex changes.
 
 To have `make check` run the tests, [Check](https://libcheck.github.io/check/)
 needs to be installed before running `configure`.
